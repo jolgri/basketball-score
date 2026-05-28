@@ -1,0 +1,75 @@
+:root {
+    --color-black: #080001;
+    --color-dblue: #1B244A;
+    --color-red: #F94F6D;
+    --color-blue: #9AABDB;
+    --color-white: #EEEEEE;
+    --font-size-xxl: 90px;
+    --font-size-xl: 40px;
+    --font-size-s: 18px;
+    --font-family-score: CursedTimerUlil;
+    --font-family-title: Verdana, sans-serif;
+}
+
+
+body {
+    margin: 0;
+    background-color: var(--color-blue);
+}
+
+@font-face {
+    font-family: 'CursedTimerUlil';
+    src: url('./public/fonts/CursedTimerUlil-Aznm.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    margin: 200px;
+    background-color: #1B244A;
+    border: #F94F6D 2px solid;
+    border-radius: 5px;
+    height: 60vh;
+
+}
+
+h3 {
+    font-size: var(--font-size-xl);
+    font-family: var(--font-family-title);
+    color: var(--color-white);
+    padding: 2em;
+}
+
+.score-main-box {
+    width: 25vw;
+    text-align: center;
+
+}
+
+.score-box {
+    border-color: yellow 5px solid;
+    background-color: var(--color-black);
+    margin: 20px auto;
+}
+
+.score {
+    line-height: 200px;
+    font-family: 'CursedTimerUlil', monospace;
+    font-size: var(--font-size-xxl);
+    color: var(--color-red);
+}
+
+.add-btn {
+    width: 45px;
+    height: 45px;
+    font-family: var(--font-family-title);
+    font-size: var(--font-size-s);
+    color: var(--color-blue);
+    background-color: transparent;
+    border: var(--color-blue) 2px solid;
+    border-radius: 5px;
+    margin: 10px;
+
+}
