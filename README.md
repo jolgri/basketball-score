@@ -1,0 +1,1 @@
+The app displays the score of 2 basketball teams home and guests. You can add 1, 2 or 3 points automatically. If you close the website, everything starts from 0.
