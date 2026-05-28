@@ -7,6 +7,9 @@
     --font-size-xxl: 90px;
     --font-size-xl: 40px;
     --font-size-s: 18px;
+    --font-size-xxl-min: 32px;
+    --font-size-xl-min: 32px;
+    --font-size-s-min: 16px;
     --font-family-score: CursedTimerUlil;
     --font-family-title: Verdana, sans-serif;
 }
@@ -14,6 +17,7 @@
 
 body {
     margin: 0;
+    padding: 0;
     background-color: var(--color-blue);
 }
 
@@ -27,12 +31,11 @@ body {
 .container {
     display: flex;
     justify-content: space-around;
-    margin: 200px;
+    margin: 50px;
     background-color: #1B244A;
     border: #F94F6D 2px solid;
     border-radius: 5px;
-    height: 60vh;
-
+    height: 80vh;
 }
 
 h3 {
@@ -71,5 +74,44 @@ h3 {
     border: var(--color-blue) 2px solid;
     border-radius: 5px;
     margin: 10px;
+
+}
+
+@media screen and (max-width:600px) {
+    .container {
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+        /* text-align: center; */
+        justify-content: space-around;
+        margin: 5px;
+    }
+
+    .score-main-box {
+        /* display: flex;
+        flex-direction: column; */
+        height: auto;
+        width: 95vw;
+        text-align: center;
+        font-size: var(--font-size-xl-min);
+
+    }
+
+    .score-box {
+        height: 20vh;
+        font-size: var(--font-size-xxl-min);
+    }
+
+    .add-btn-box {
+        display: flex;
+        flex-direction: row;
+        font-size: var(--font-size-s-min);
+        justify-content: space-around;
+    }
+
+    h3 {
+        padding: 0em;
+        margin: 1em 0em;
+    }
 
 }
